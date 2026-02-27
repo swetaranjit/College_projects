@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="contact.css">
+    <script defer src="script1.js"></script>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <img src="image/a.jpg" alt="Logo"> THE GROCERY STORE
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="home.html" >HOME</a></li>
+                <li><a href="shop.html">SHOP</a></li>
+               <!--<li><a href="#">CATEGORY</a></li>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">BLOG</a></li>--> 
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="contact.html" class="active">CONTACT</a></li>
+                <li><a href="buyer login.html" >LOGIN</a>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section class="contact">
+            <h2>Contact Us</h2>
+            <p>Got a question? We'd love to hear from you! Send us a message, and we will respond as soon as possible.</p>
+            
+            <div class="contact-info">
+                <p><strong>Phone:</strong> +9779803687522</p>
+                <p><strong>Email:</strong> contact@groceryshop.com</p>
+                <p><strong>Address:</strong> kathmandu,Nepal</p>
+            </div>
+            
+            <form id="contactForm">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea>
+                
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 The Grocery Shop. All rights reserved.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOP</title>
+    <link rel="stylesheet" href="shop.css">
+   
+    <script>
+        /*let cart = [];
+        function addToCart(product) {
+            cart.push(product);
+            updateCart();
+        }
+        function updateCart() {
+            document.getElementById('cart').innerHTML = cart.map(p => `<p>${p}</p>`).join('');
+        }*/
+        let cart = [];
+        function addToCart(product) {
+            alert("Added to cart");
+            cart.push(product);
+            updateCart();
+        }
+        function updateCart() {
+            document.getElementById('cart').innerHTML = cart.map(p => `<p>${p}</p>`).join('');
+        }
+        function searchProducts() {
+            let input = document.getElementById('search').value.toLowerCase();
+            let products = document.querySelectorAll('.product');
+            products.forEach(product => {
+                let productName = product.querySelector('h3').innerText.toLowerCase();
+                if (productName.includes(input)) {
+                    product.style.display = 'block';
+                } else {
+                    product.style.display = 'none';
+                }
+            });
+        }
+    </script>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <img src="image/a.jpg" alt="Logo">THE GROCERY STORE
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="home.html" >HOME</a></li>
+                <li><a href="shop.html" class="active">SHOP</a></li>
+               <!--<li><a href="#">CATEGORY</a></li>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">BLOG</a></li>--> 
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+                <li><a href="buyer login.html" >LOGIN</a>
+            </ul>
+        </nav>
+    </header>
+    <section class="search">
+        <h1>Shop</h1>
+        <p>Browse our collection and add items to your cart.</p>
+        <div class="search-container">
+            <input type="text" id="search" placeholder="Search products...">
+            <button class="btn"onclick="searchProducts()">Search</button>
+        </div>
+    </section>
+    
+    <section class="best-seller">
+        <div class="product">
+            <img src="image/avocado.jpg" alt="Snake Plant">
+            <h3>Avocado</h3>
+            <p class="price">Rs 270</p>
+            <button class="add-to-cart" onclick="addToCart('Avocado- Rs 270')">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="image/almond.jpeg" alt="Candelabra Aloe">
+            <h3>Almond Milk</h3>
+            <p class="price">Rs 350</p>
+            <button class="add-to-cart" onclick="addToCart('Almond Milk- Rs 350')">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="image/egg.jpg" alt="Egg">
+            <h3>Egg</h3>
+            <p class="price">Rs 250</p>
+            <button class="add-to-cart" onclick="addToCart('Egg- Rs 250')">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="image/Milk.jpg" alt="Everyday Milk">
+            <h3>Everday Milk</h3>
+            <p class="price">Rs 1500.00</p>
+            <button class="add-to-cart" onclick="addToCart('Everyday Milk - Rs1500.00')">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="image/rice.jpg" alt="Basmati Rice">
+            <h3>Basmati Rice</h3>
+            <p class="price">Rs 1000.00</p>
+            <button class="add-to-cart" onclick="addToCart('Basmati Rice- Rs 1000.00')">Add to Cart</button>
+        </div>
+    </div>
+    <div class="product">
+        <img src="image/colgate.jpg" alt="Product 4">
+        <h3>Colgate </h3>
+        <p class="price">Rs 190.00</p>
+        <button class="add-to-cart" onclick="addToCart('Colgate - Rs 190.00')">Add to Cart</button>
+    </div>
+</div>
+<div class="product">
+    <img src="image/current.jpg" alt="Product 5">
+    <h3>Current</h3>
+    <p class="price">Rs 260.00</p>
+    <button class="add-to-cart" onclick="addToCart('Current - Rs 260.00')">Add to Cart</button>
+</div>
+</div>
+<div class="product">
+    <img src="image/digestive.jpg" alt="Product 6">
+    <h3>Digestive Biscuit </h3>
+    <p class="price">Rs 200.00</p>
+    <button class="add-to-cart" onclick="addToCart('Digestive Biscuit - Rs 200.00')">Add to Cart</button>
+</div>
+</div>
+<div class="product">
+    <img src="image/candy.jpg" alt="Product 7">
+    <h3>Gai Chocolate</h3>
+    <p class="price">Rs 400.00</p>
+    <button class="add-to-cart" onclick="addToCart('Chocolate - Rs 400.00')">Add to Cart</button>
+</div>
+</div>
+<div class="product">
+    <img src="image/coffee.jpg" alt="Product 3">
+    <h3>Nestle Coffee</h3>
+    <p class="price">Rs 500.00</p>
+    <button class="add-to-cart" onclick="addToCart('Nestle Coffee- Rs 500.00')">Add to Cart</button>
+</div>
+</div>
+<div class="product">
+    <img src="image/butter.jpg" alt="Product 3">
+    <h3>Amul Butter</h3>
+    <p class="price">Rs 400.00</p>
+    <button class="add-to-cart" onclick="addToCart('Amul Butter- Rs 400.00')">Add to Cart</button>
+</div>
+</div>
+<div class="product">
+    <img src="image/drinks.jpg" alt="Product 3">
+    <h3>Soft Drinks</h3>
+    <p class="price">Rs 200.00</p>
+    <button class="add-to-cart" onclick="addToCart('Soft Drinks- Rs 200.00')">Add to Cart</button>
+</div>
+</div>
+<div class="product">
+    <img src="image/bread.jpg" alt="Product 3">
+    <h3>Bread</h3>
+    <p class="price">Rs 60.00</p>
+    <button class="add-to-cart" onclick="addToCart('Bread - Rs 60.00')">Add to Cart</button>
+</div>
+</div>
+<div class="product">
+    <img src="image/ketchep.jpg" alt="Product 3">
+    <h3>Kissan Ketchep</h3>
+    <p class="price">Rs 300.00</p>
+    <button class="add-to-cart" onclick="addToCart('Kissan Ketchep - Rs 300.00')">Add to Cart</button>
+</div>
+</div>
+<div class="product">
+    <img src="image/chips.jpg" alt="Product 3">
+    <h3>Lays</h3>
+    <p class="price">Rs 50.00</p>
+    <button class="add-to-cart" onclick="addToCart('Lays- Rs 50.00')">Add to Cart</button>
+</div>
+</div>
+<div class="product">
+    <img src="image/juice.jpg" alt="Product 3">
+    <h3>Real Juice</h3>
+    <p class="price">Rs 280.00</p>
+    <button class="add-to-cart" onclick="addToCart('Real Juice - Rs 280.00')">Add to Cart</button>
+</div>
+</div>
+        <div class="product">
+            <img src="image/vegetable.jpg" alt="Product 3">
+            <h3>Fresh Vegetable</h3>
+            <p class="price">Rs 200.00</p>
+            <button class="add-to-cart" onclick="addToCart('Fresh Vegetable - Rs 200.00')">Add to Cart</button>
+        </div>
+    </section>
+    
+    <section class="cart">
+        <h2>Shopping Cart</h2>
+        <div id="cart"></div>
+    </section>
+    <footer>
+        <p>&copy; 2025 The Grocery Store. All rights reserved.</p>
+    </footer>
+</body>
+</html>     

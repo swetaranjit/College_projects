@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buyer Login</title>
+    <link rel="stylesheet" href="login.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <img src="image/a.jpg" alt="Logo"> THE GROCERY STORE
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="home.html">HOME</a></li>
+                <li><a href="shop.html">SHOP</a></li>
+               <!--<li><a href="#">CATEGORY</a></li>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">LOGIN</a></li>--> 
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+                <li><a href="buyer login.html" class="active">LOGIN</a>
+                    
+            </ul>
+        </nav>
+    </header>
+    <div class="container">
+        <h1>Buyer Login</h1>
+        <form id="buyerLoginForm">
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                >
+            </div>
+            <div class="form-group">
+                <label for="password">Password:</label>
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Enter your password"
+                    pattern="^(?=.*\d).{8,}$"
+                    title="Password must be at least 8 characters long and include at least one number."
+                    required
+                >
+                <span class="toggle-password" onclick="togglePasswordVisibility()"></span>
+            </div>
+            <button type="submit" class="btn buyer-btn">Login</button>
+            <p class="register-text">Don't have an account? <a href="buyer-register.html" class="register-link">Register</a></p>
+        </form>
+    </div>
+    <script src="script.js"></script>
+    <footer>
+        <p>&copy; 2025 THE GROCERY STORE. All rights reserved.</p>
+    </footer>
+</body>
+</html>
